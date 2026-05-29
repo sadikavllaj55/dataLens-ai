@@ -1,3 +1,3 @@
-from .workflow import DataPipeline
+from .pipeline import DataPipeline
 
 __all__ = ["DataPipeline"]
